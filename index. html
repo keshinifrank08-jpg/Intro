@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Self Introduction</title>
+    <style>
+        body {
+            font-family: "Poppins", sans-serif;
+            background-color: #f0f4f8;
+            color: #333;
+            text-align: center;
+            padding: 50px;
+        }
+        .intro {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            display: inline-block;
+            padding: 30px;
+            max-width: 500px;
+        }
+        h1 {
+            color: #0077b6;
+        }
+        p {
+            font-size: 18px;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <div class="intro">
+        <h1>Hello! 👋 I'm Keshini Franklin</h1>
+        <p>
+            I’m a college student with a passion for learning, creativity, and technology.  
+            I enjoy exploring new ideas, improving my skills, and working on meaningful projects.  
+            My interests include Artificial Intelligence, design, and innovation.
+        </p>
+        <p>✨ Always learning, growing, and creating something new!</p>
+    </div>
+</body>
+</html>
